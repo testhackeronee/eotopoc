@@ -1,0 +1,15 @@
+{
+  "rewrites": [
+    { "source": "/candles/desc.json/:path*", "destination": "/candles/desc.json" },
+    { "source": "/candles/metadata.json/:path*", "destination": "/candles/metadata.json" }
+  ],
+  "headers": [
+    {
+      "source": "/candles/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    }
+  ]
+}

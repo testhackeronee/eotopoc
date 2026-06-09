@@ -1,0 +1,414 @@
+{
+ "MetaDataPerInstrument": [
+  {
+   "InstrumentID": 1,
+   "IntervalData": [
+    {
+     "Interval": "OneMinute",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FiveMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "TenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FifteenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "ThirtyMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneHour",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FourHours",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneDay",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneWeek",
+     "CandlesAvilable": 1000
+    }
+   ]
+  },
+  {
+   "InstrumentID": 2,
+   "IntervalData": [
+    {
+     "Interval": "OneMinute",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FiveMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "TenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FifteenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "ThirtyMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneHour",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FourHours",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneDay",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneWeek",
+     "CandlesAvilable": 1000
+    }
+   ]
+  },
+  {
+   "InstrumentID": 5,
+   "IntervalData": [
+    {
+     "Interval": "OneMinute",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FiveMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "TenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FifteenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "ThirtyMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneHour",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FourHours",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneDay",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneWeek",
+     "CandlesAvilable": 1000
+    }
+   ]
+  },
+  {
+   "InstrumentID": 17,
+   "IntervalData": [
+    {
+     "Interval": "OneMinute",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FiveMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "TenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FifteenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "ThirtyMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneHour",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FourHours",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneDay",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneWeek",
+     "CandlesAvilable": 1000
+    }
+   ]
+  },
+  {
+   "InstrumentID": 18,
+   "IntervalData": [
+    {
+     "Interval": "OneMinute",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FiveMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "TenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FifteenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "ThirtyMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneHour",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FourHours",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneDay",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneWeek",
+     "CandlesAvilable": 1000
+    }
+   ]
+  },
+  {
+   "InstrumentID": 19,
+   "IntervalData": [
+    {
+     "Interval": "OneMinute",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FiveMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "TenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FifteenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "ThirtyMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneHour",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FourHours",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneDay",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneWeek",
+     "CandlesAvilable": 1000
+    }
+   ]
+  },
+  {
+   "InstrumentID": 27,
+   "IntervalData": [
+    {
+     "Interval": "OneMinute",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FiveMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "TenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FifteenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "ThirtyMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneHour",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FourHours",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneDay",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneWeek",
+     "CandlesAvilable": 1000
+    }
+   ]
+  },
+  {
+   "InstrumentID": 1001,
+   "IntervalData": [
+    {
+     "Interval": "OneMinute",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FiveMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "TenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FifteenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "ThirtyMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneHour",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FourHours",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneDay",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneWeek",
+     "CandlesAvilable": 1000
+    }
+   ]
+  },
+  {
+   "InstrumentID": 1002,
+   "IntervalData": [
+    {
+     "Interval": "OneMinute",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FiveMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "TenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FifteenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "ThirtyMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneHour",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FourHours",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneDay",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneWeek",
+     "CandlesAvilable": 1000
+    }
+   ]
+  },
+  {
+   "InstrumentID": 1111,
+   "IntervalData": [
+    {
+     "Interval": "OneMinute",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FiveMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "TenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FifteenMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "ThirtyMinutes",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneHour",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "FourHours",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneDay",
+     "CandlesAvilable": 1000
+    },
+    {
+     "Interval": "OneWeek",
+     "CandlesAvilable": 1000
+    }
+   ]
+  }
+ ]
+}
